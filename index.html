@@ -1,0 +1,685 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+  >
+  <meta
+    http-equiv="X-UA-Compatible"
+    content="ie=edge"
+  >
+  <title>DudeShape</title>
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+</head>
+<body>
+<header class="header container">
+  <a
+    href="#"
+    class="header-logo"
+  >
+    <img
+      class="header-logo-img"
+      src="./image/header-logo.png"
+      alt="DudeShape"
+      loading="lazy"
+    >
+  </a>
+  <nav class="navbar">
+    <ul class="navbar-list">
+      <li>
+        <a
+          class="navbar-link"
+          href="#home"
+        >Home
+        </a>
+      </li>
+      <li>
+        <a
+          class="navbar-link"
+          href="#about"
+        >About
+        </a>
+      </li>
+      <li>
+        <a
+          class="navbar-link"
+          href="#features"
+        >Features
+        </a>
+      </li>
+      <li>
+        <a
+          class="navbar-link"
+          href="#contact"
+        >Contact
+        </a>
+      </li>
+    </ul>
+  </nav>
+  <div class="header-actions">
+    <button
+      class="search-button"
+      type="button"
+      aria-label="Открыть поиск"
+      data-js-search-button
+    >
+      <img
+        src="./icons/search-btn.svg"
+        alt=""
+      >
+    </button>
+
+    <div
+      class="menu-button"
+      type="button"
+      aria-label="Открыть меню"
+    ><span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+  <div
+    class="search-panel"
+    data-js-search-panel
+  >
+    <form class="search-form">
+      <input
+        class="search-input"
+        type="text"
+        placeholder="Search furniture..."
+      >
+      <button
+        class="search-submit"
+        type="submit"
+      >
+        Search
+      </button>
+    </form>
+  </div>
+  <div
+    class="dropdown-menu"
+    data-js-dropdown-menu
+  >
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#contact">Contact</a>
+  </div>
+</header>
+<main class="container">
+  <section
+    class="hero"
+    id="home"
+  >
+    <img
+      class="hero-img"
+      src="./image/hero-img.png"
+      alt="hero-image"
+      loading="lazy"
+    >
+    <div class="hero-content">
+      <h1 class="hero-title">We Help You Make<br>Modern Furniture</h1>
+      <p class="hero-desk">
+        All of our furniture uses the best materials and<br> choices for our
+        customers.All of our furniture uses<br> the best materials
+      </p>
+      <a
+        href="#"
+        class="hero-btn"
+      >
+        Explore More
+      </a>
+    </div>
+  </section>
+  <section class="partners">
+    <h2 class="partners-title">
+      Trusted by 20,000+ companies
+    </h2>
+    <ul class="partners-list">
+      <li class="partners-item">
+        <img
+          class="partners-img"
+          src="./icons/mastercard-icon.png"
+          alt="Mastercard"
+          loading="lazy"
+        />
+      </li>
+      <li class="partners-item">
+        <img
+          class="partners-img"
+          src="./icons/airbnb-icon.png"
+          alt="air-bnb"
+          loading="lazy"
+        />
+      </li>
+      <li class="partners-item">
+        <img
+          class="prtners-img"
+          src="./icons/Uber-icon.png"
+          alt="Uber"
+          loading="lazy"
+        />
+      </li>
+      <li class="partners-item">
+        <img
+          class="partners-img"
+          src="./icons/PayPal-icon.png"
+          alt="PayPal"
+          loading="lazy"
+        />
+      </li>
+      <li class="partners-item">
+        <img
+          class="partners-img"
+          src="./icons/Visa-icon.png"
+          alt="Visa"
+          loading="lazy"
+        />
+      </li>
+      <li class="partners-item">
+        <img
+          class="partners-img"
+          src="./icons/Stripe-icon.png"
+          alt="Stripe"
+          loading="lazy"
+        />
+      </li>
+    </ul>
+  </section>
+  <section class="about" id="about">
+    <div class="about-image">
+      <img
+        src="./image/Living-Room-img.png"
+        alt="Living Room"
+        loading="lazy"
+      >
+    </div>
+    <div class="about-content">
+      <h2 class="about-title">
+        About Us
+      </h2>
+      <p class="about-deskription">
+        All of our furniture uses the best materials and choices
+        for our customers. All of our furniture uses the
+        best materials
+      </p>
+      <div class="about-features">
+        <article class="about-feature">
+          <img
+            class="about-feature-img"
+            src="./icons/quality-icon.png"
+            alt="quality"
+            loading="lazy"
+          />
+          <div class="about-feature_content">
+            <h3 class="about-feature-title">
+              Best Quality
+            </h3>
+            <p class="about-feature-desk">
+              All of our furniture uses the best materials and choices
+            </p>
+          </div>
+        </article>
+
+        <article class="about-feature">
+          <img
+            class="about-feature-img"
+            src="./icons/secure-icon.png"
+            alt="secure-icon"
+            loading="lazy"
+          />
+          <div class="about-feature_content">
+            <h3 class="about-feature-title">
+              100% Secure
+            </h3>
+            <p class="about-feature-desk">
+              All of our furniture uses the best materials and choices
+            </p>
+          </div>
+        </article>
+
+        <article class="about-feature">
+          <img
+            class="about-feature-img"
+            src="./icons/free-delivery-icon.png"
+            alt="free-delivery"
+            loading="lazy"
+          />
+
+          <div class="about-feature_content">
+            <h3 class="about-feature-title">
+              Free Shopping
+            </h3>
+            <p class="about-feature-desk">
+              All of our furniture uses the best materials and choices
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="popular" id="features">
+    <div class="popular-header">
+      <h2 class="popular-title">
+        Our Popular Furniture
+      </h2>
+      <div class="popular-content">
+        <p class="popular-desk">
+          All of our furniture uses the best materials and choices for our
+          customers.All of our furniture uses the best materials and choices for
+          our customers.
+        </p>
+        <div class="popular-controls">
+          <button
+            type="button"
+            class="popular-control popular-control--prev"
+            aria-label="Previous products"
+          >
+            <img
+              src="./icons/previous-btn.png"
+              alt=""
+              loading="lazy"
+            ></button>
+          <button
+            type="button"
+            class="popular-control popular-control--next"
+            aria-label="Next products"
+          >
+            <img
+              src="./icons/next-btn.png"
+              alt=""
+              loading="lazy"
+            ></button>
+        </div>
+      </div>
+      </div>
+    <div class="popular-cards">
+      <article class="popular-card">
+        <img
+          class="popular-card-image"
+          src="./image/table.png"
+          alt="White Swan Chair"
+          loading="lazy"
+        >
+
+        <div class="popular-card-body">
+
+          <div class="popular-card-header">
+            <h3 class="popular-card-title">
+              White Swan Chair
+            </h3>
+
+            <div class="popular-card-actions">
+              <button
+                data-js-heart-button
+                type="button"
+                class="popular-card-action"
+                aria-label="Add to favorites"
+              >
+                <img
+                  class="popular-card-action-img"
+                  src="./icons/heart-icon.png"
+                  alt=""
+                ></button>
+
+              <button
+                type="button"
+                class="popular-card-action"
+                aria-label="Share product"
+              >
+                <img
+                  src="./icons/share-icon.png"
+                  alt=""
+                ></button>
+            </div>
+          </div>
+
+          <div class="popular-card-footer">
+            <span class="popular-card-price">
+                $40
+            </span>
+
+            <a
+              href="#"
+              class="popular-card-button"
+            >
+              Buy Now
+            </a>
+          </div>
+
+        </div>
+      </article>
+
+      <article class="popular-card">
+        <img
+          class="popular-card-image"
+          src="./image/table_2.png"
+          alt="White Swan Chair"
+          loading="lazy"
+        >
+
+        <div class="popular-card-body">
+
+          <div class="popular-card-header">
+            <h3 class="popular-card-title">
+              White Swan Chair
+            </h3>
+
+            <div class="popular-card-actions">
+              <button
+                data-js-heart-button
+                type="button"
+                class="popular-card-action"
+                aria-label="Add to favorites"
+              ><img
+                class="popular-card-action-img"
+                src="./icons/heart-icon.png"
+                alt=""
+              ></button>
+
+              <button
+                type="button"
+                class="popular-card-action"
+                aria-label="Share product"
+              ><img
+                src="./icons/share-icon.png"
+                alt=""
+              ></button>
+            </div>
+          </div>
+
+          <div class="popular-card-footer">
+            <span class="popular-card-price">
+                $40
+            </span>
+
+            <a
+              href="#"
+              class="popular-card-button"
+            >
+              Buy Now
+            </a>
+          </div>
+
+        </div>
+      </article>
+
+      <article class="popular-card">
+        <img
+          class="popular-card-image"
+          src="./image/living-room.png"
+          alt="White Swan Chair"
+          loading="lazy"
+        >
+
+        <div class="popular-card-body">
+
+          <div class="popular-card-header">
+            <h3 class="popular-card-title">
+              White Swan Chair
+            </h3>
+
+            <div class="popular-card-actions">
+              <button
+                data-js-heart-button
+                type="button"
+                class="popular-card-action"
+                aria-label="Add to favorites"
+              ><img
+                class="popular-card-action-img"
+                src="./icons/heart-icon.png"
+                alt=""
+              ></button>
+
+              <button
+                type="button"
+                class="popular-card-action"
+                aria-label="Share product"
+              ><img
+                src="./icons/share-icon.png"
+                alt=""
+              ></button>
+            </div>
+          </div>
+
+          <div class="popular-card-footer">
+            <span class="popular-card-price">
+                $40
+            </span>
+
+            <a
+              href="#"
+              class="popular-card-button"
+            >
+              Buy Now
+            </a>
+          </div>
+
+        </div>
+      </article>
+    </div>
+  </section>
+  <section
+    class="furniture"
+    id="furniture"
+  >
+    <h1 class="furniture-title">
+      All Furniture
+    </h1>
+    <div class="furniture-tabs">
+      <button
+        type="button"
+        class="furniture-tab"
+      >
+        Shop By Room
+      </button>
+      <button
+        type="button"
+        class="furniture-tab"
+      >
+        Shop By Category
+      </button>
+      <button
+        type="button"
+        class="furniture-tab"
+      >
+        Shop By Style
+      </button>
+    </div>
+    <div class="furniture-content">
+      <img
+        class="furniture-image"
+        src="./image/furniture-img.png"
+        alt="furniture image"
+        loading="lazy"
+      >
+      <div class="furniture-categories">
+
+        <button
+          type="button"
+          class="furniture-category"
+        >
+          <img
+            class="furniture-category-icon"
+            src="./icons/living-room-icon.png"
+            alt=""
+            loading="lazy"
+          >
+
+          <span class="furniture-category-title">
+        Living Room
+      </span>
+        </button>
+
+        <button
+          type="button"
+          class="furniture-category"
+        >
+          <img
+            class="furniture-category-icon"
+            src="./icons/kitchen-icon.png"
+            alt=""
+            loading="lazy"
+          >
+
+          <span class="furniture-category-title">
+        Kitchen
+      </span>
+        </button>
+
+        <button
+          type="button"
+          class="furniture-category"
+        >
+          <img
+            class="furniture-category-icon"
+            src="./icons/dining-room-icon.png"
+            alt=""
+            loading="lazy"
+          >
+
+          <span class="furniture-category-title">
+        Dining Room
+      </span>
+        </button>
+
+        <button
+          type="button"
+          class="furniture-category is-active"
+        >
+          <img
+            class="furniture-category-icon"
+            src="./icons/office-icon.png"
+            alt=""
+            loading="lazy"
+          >
+
+          <span class="furniture-category-title">
+        Office
+      </span>
+        </button>
+
+        <button
+          type="button"
+          class="furniture-category"
+        >
+          <img
+            class="furniture-category-icon"
+            src="./icons/bed-room-icon.png"
+            alt=""
+            loading="lazy"
+          >
+
+          <span class="furniture-category-title">
+        Bed Room
+      </span>
+        </button>
+
+        <button
+          type="button"
+          class="furniture-category"
+        >
+          <img
+            class="furniture-category-icon"
+            src="./icons/hallway-icon.png"
+            alt=""
+            loading="lazy"
+          >
+
+          <span class="furniture-category-title">
+        Hallway
+      </span>
+        </button>
+
+      </div>
+    </div>
+  </section>
+  <section class="reviews">
+    <img
+      class="reviews-image"
+      src="./image/reviews-img.png"
+      alt="reviews image"
+      loading="lazy"
+    />
+    <div class="reviews-content">
+      <h2 class="reviews-title">
+        Our customers are very important to us
+      </h2>
+      <p class="reviews-deskription">
+        All of our furniture uses the best materials and choices for our
+        customers.All of our furniture uses the best materials and choices for
+        our customers.
+      </p>
+      <div class="reviews-author">
+        <img
+          class="reviews-author-image"
+          src="./image/reviews-author.png"
+          alt="Mh Jibon"
+          width="50"
+          height="50"
+          loading="lazy"
+        />
+
+        <div class="reviews-author-info">
+        <span class="reviews-author-name">
+          Mh Jibon
+        </span>
+
+          <div class="reviews-rating">
+            <img
+              class="reviews-rating-star"
+              src="./icons/star.png"
+              alt="star"
+              width="16"
+              height="16"
+              loading="lazy"
+            />
+            <span class="reviews-rating-value">4.8</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="subscribe" id="contact">
+    <div class="subscribe-content">
+      <h2 class="subscribe-title">
+        Subscribe to get the latest news about us
+      </h2>
+      <p class="subscribe-description">
+        Stay updated with our latest furniture collections, exclusive offers,
+        and interior design inspiration delivered straight to your inbox.
+      </p>
+      <form class="subscribe-form" action="">
+        <div class="subscribe-field">
+          <img
+            class="subscribe-icon"
+            src="./icons/email-icon.png"
+            alt=""
+          >
+          <label>
+            <input
+              type="email"
+              class="subscribe-input"
+              placeholder="Enter your email"
+              required
+            >
+          </label>
+        </div>
+        <button
+          class="subscribe-button"
+          type="submit"
+        >
+          Register
+        </button>
+      </form>
+    </div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
