@@ -17,98 +17,92 @@
   >
 </head>
 <body>
-<header class="header container">
-  <a
-    href="#"
-    class="header-logo"
-  >
-    <img
-      class="header-logo-img"
-      src="./image/header-logo.png"
-      alt="DudeShape"
-      loading="lazy"
-    >
-  </a>
-  <nav class="navbar">
-    <ul class="navbar-list">
-      <li>
-        <a
-          class="navbar-link"
-          href="#home"
-        >Home
-        </a>
-      </li>
-      <li>
-        <a
-          class="navbar-link"
-          href="#about"
-        >About
-        </a>
-      </li>
-      <li>
-        <a
-          class="navbar-link"
-          href="#features"
-        >Features
-        </a>
-      </li>
-      <li>
-        <a
-          class="navbar-link"
-          href="#contact"
-        >Contact
-        </a>
-      </li>
-    </ul>
-  </nav>
-  <div class="header-actions">
-    <button
-      class="search-button"
-      type="button"
-      aria-label="Открыть поиск"
-      data-js-search-button
+<header class="header">
+  <div class="header-inner">
+    <a
+      href="#"
+      class="header-logo"
     >
       <img
-        src="./icons/search-btn.svg"
-        alt=""
+        class="header-logo-img"
+        src="./image/header-logo.png"
+        alt="DudeShape"
       >
-    </button>
+    </a>
 
-    <div
-      class="menu-button"
-      type="button"
-      aria-label="Открыть меню"
-    ><span></span>
-      <span></span>
-      <span></span>
+    <nav class="navbar" aria-label="Main navigation">
+      <ul class="navbar-list">
+        <li><a class="navbar-link" href="#home">Home</a></li>
+        <li><a class="navbar-link" href="#about">About</a></li>
+        <li><a class="navbar-link" href="#features">Features</a></li>
+        <li><a class="navbar-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <div class="header-action">
+        <button
+          class="search-button"
+          type="button"
+          aria-label="Открыть поиск"
+          aria-expanded="false"
+          aria-controls="site-search-panel"
+          data-js-search-button
+        >
+          <img src="./icons/search-btn.svg" alt="">
+        </button>
+
+        <div
+          class="search-panel"
+          id="site-search-panel"
+          aria-hidden="true"
+          data-js-search-panel
+        >
+          <form class="search-form" role="search">
+            <label class="visually-hidden" for="site-search-input">
+              Search furniture
+            </label>
+            <input
+              class="search-input"
+              id="site-search-input"
+              type="search"
+              placeholder="Search furniture..."
+              autocomplete="off"
+              required
+            >
+            <button class="search-submit" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="header-action">
+        <button
+          class="menu-button"
+          type="button"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="site-dropdown-menu"
+          data-js-menu-button
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav
+          class="dropdown-menu"
+          id="site-dropdown-menu"
+          aria-label="Additional navigation"
+          aria-hidden="true"
+          data-js-dropdown-menu
+        >
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#features">Features</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
     </div>
-  </div>
-  <div
-    class="search-panel"
-    data-js-search-panel
-  >
-    <form class="search-form">
-      <input
-        class="search-input"
-        type="text"
-        placeholder="Search furniture..."
-      >
-      <button
-        class="search-submit"
-        type="submit"
-      >
-        Search
-      </button>
-    </form>
-  </div>
-  <div
-    class="dropdown-menu"
-    data-js-dropdown-menu
-  >
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#features">Features</a>
-    <a href="#contact">Contact</a>
   </div>
 </header>
 <main class="container">
