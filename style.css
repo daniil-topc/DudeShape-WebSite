@@ -31,7 +31,7 @@ body {
   --color-black: #383738;
 
   --font-family-primary: "Montserrat", sans-serif;
-  --font-family-secondary: "DMSans", sans-sefir;
+  --font-family-secondary: "DMSans", sans-serif;
 }
 
 a {
@@ -536,14 +536,24 @@ a {
   row-gap: 10px;
   padding-inline: 65px;
   padding-block: 15px;
+  -webkit-appearance: none;
+  appearance: none;
+  font-family: var(--font-family-primary), sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--color-black);
   background-color: transparent;
   border: 1px solid #D9DCE5;
+  border-radius: 0;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
   transition: 0.3s ease;
 }
 
-.furniture-category span {
-  font-family: var(--font-family-primary), sans-serif;
-  font-size: 16px;
+.furniture-category-title {
+  font: inherit;
+  color: inherit;
 }
 
 .furniture-category.is-active {
